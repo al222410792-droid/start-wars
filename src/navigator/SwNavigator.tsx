@@ -2,12 +2,12 @@ import React from "react";
 import { createStackNavigator } from "@react-navigation/stack";
 import { HomeScreen } from "../screens/HomeScreen";
 import { SwScreen } from "../screens/SwScreen";
-import { RootStackParams } from '../../navigator/SwNavigator';
+import { RootStackParamList } from './types';
 
 
 export const SwNavigator = () => {
 
-    const Stack = createStackNavigator<RootStackParams>();
+    const Stack = createStackNavigator<RootStackParamList>();
 
     return(
         <Stack.Navigator
