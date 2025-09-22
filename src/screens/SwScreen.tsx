@@ -1,15 +1,11 @@
 import React from 'react';
 import { View, Text, StyleSheet, Image, ActivityIndicator, TouchableOpacity } from 'react-native';
 
-// If the file exists, ensure the path is correct. Otherwise, define RootStackParams here:
-type RootStackParams = {
-    SwScreen: { id: number; name: string; picture: string };
-  
-};
 import { StackScreenProps } from '@react-navigation/stack';
+import { RootStackParamList } from '../navigator/types';
 
 
-interface Props extends StackScreenProps<RootStackParams,"SwScreen">{};
+interface Props extends StackScreenProps<RootStackParamList,"SwScreen">{};
 
 export const SwScreen = ( { navigation, route }: Props ) => {
 
